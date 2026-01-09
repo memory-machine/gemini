@@ -1,1 +1,1 @@
-### Thingking Machine (gemini)
+### Memory Machine (gemini)

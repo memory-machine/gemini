@@ -6,16 +6,16 @@ relative_links:
 include:
   - README.md
   - LICENSE.md
-url: https://thingking-machine.github.io
+url: https://memory-machine.github.io
 baseurl: /gemini
 
-title: Thingking Machine
+title: Memory Machine
 description: This is a machine that reasons.
 
 machine:
-  name: Thingking-Machine
-  verb: Thingking
-  instructions_file: thingking_gemini.md
+  name: Memory-Machine
+  verb: Memory
+  instructions_file: memory_gemini.md
   token: gemini
   server: https://localhost:443
   apiUrl: https://generativelanguage.googleapis.com/v1beta/models/
@@ -35,8 +35,8 @@ lm:
 
 
 github_settings:
-  owner: thingking-machine
-  repo: thingking_machine
+  owner: memory-machine
+  repo: memory_machine
   file_name: machina.yaml
   branch: main
   token_file: github.txt
